@@ -1,0 +1,212 @@
+
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* .nav-container {
+  display: flex;
+  
+  gap: 30px;
+  margin: 5px;
+  justify-content: center;
+} */
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 20px;
+  justify-content: space-between;
+}
+
+
+.navigation ul {
+  flex-wrap: wrap;
+}
+
+.navigation ul {
+  list-style: none;
+  display: flex;     
+  gap: 40px;         
+}
+.navigation li  {
+  cursor: pointer;
+  color: blue;
+  margin: 5px;
+}
+
+
+.card-cont{
+  background-color: #1e1e1e;
+  padding: 30px;        /* ✅ instead of height */
+}
+
+.card{
+  background-color: #ffa100;
+  padding: 25px;        /* ✅ makes color look correct */
+  border-radius: 12px;  /* optional but matches reference */
+  max-width: 900px;
+}
+
+.card button{
+  background-color: rgb(168, 110, 1);
+ border-radius: 5px;
+}
+
+.page-cont{
+  background-color: #1e1e1e;
+  height: 100vh;
+  text-align: center;
+  color: white;
+  gap: 5px;
+}
+.page-cont h1{
+  color: white;
+ font-size:-webkit-xxx-large;
+}
+.page-cont h2{
+  margin: 40px;
+}
+.cta-btn {
+  background-color: transparent;
+  color: orange;
+  border: 2px solid orange;     
+  padding: 10px 24px;
+  border-radius: 25px;          
+  font-size: 16px;
+  
+}
+
+
+.page-cont h3 {
+   
+  color: green;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.page-cont h3:hover {
+  color: orange
+ 
+}
+
+/* .flex-cont{
+  display: flex;
+  border: 2px solid grey;
+} */
+
+
+.flex-cont {
+  display: flex;
+  gap: 40px;
+  margin-top: 80px;
+  text-align: left;
+}
+
+.left-cont,
+.right-cont {
+  flex: 1;
+  padding: 0 40px;
+}
+
+/* vertical gray line */
+.divider {
+  width: 1px;
+  background-color: #3a3a3a;
+}
+
+/* BUILD / RUN label */
+.tag {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+.left-cont h1,
+.right-cont h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.left-cont h2,
+.right-cont h2 {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #d1d5db;
+}
+ 
+.list{
+  gap: 10px;
+}
+.list img{
+  width: 30px;
+}
+
+
+
+
+
+/* list items */
+.list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.list img {
+  width: 30px;
+}
+
+/* responsive fixes */
+@media (max-width: 900px) {
+  .page-cont {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .flex-cont {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .divider {
+    width: 100%;
+    height: 1px;
+    background-color: #3a3a3a;
+  }
+
+  .left-cont,
+  .right-cont {
+    padding: 0 20px;
+  }
+
+  .page-cont h1 {
+    font-size: 32px;
+  }
+
+  .left-cont h1,
+  .right-cont h1 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 900px) {
+  .navigation ul {
+    justify-content: flex-end;
+    gap: 15px;
+  }
+
+  .navigation li input {
+    width: 120px;
+  }
+
+  .navigation li button,
+  .navigation li select {
+    font-size: 12px;
+  }
+}
